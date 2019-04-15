@@ -1,6 +1,6 @@
 Welcome to the ADdUser wiki!
 
-> # Prerequisites:
+# Prerequisites:
 
 > - A functionnal AD server with a forest, and domain name architecture ready to host new users
 > - A Windows desktop running computer
